@@ -1,6 +1,6 @@
 # ats-resume-parser
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+[![CI](https://github.com/anuragsrawat/ats-resume-parser/actions/workflows/ci.yml/badge.svg)](https://github.com/anuragsrawat/ats-resume-parser/actions/workflows/ci.yml) [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 
 Parse resume PDFs and run **rule-based ATS checks**: two-column layouts, photos, icon fonts, sections, contact details, bullet quality, spelling and skills.
 
