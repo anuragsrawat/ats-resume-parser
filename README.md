@@ -1,5 +1,7 @@
 # ats-resume-parser
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
+
 Parse resume PDFs and run **rule-based ATS checks**: two-column layouts, photos, icon fonts, sections, contact details, bullet quality, spelling and skills.
 
 - **No AI, no API keys, no server.** Everything runs locally, in Node or the browser.
